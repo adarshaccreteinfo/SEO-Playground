@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO, AEO &amp; GEO Articles — Technical Guides &amp; Crawler Reference</title>
+  <meta name="description" content="Educational articles covering SEO, Google Search Console, robots.txt, XML sitemaps, crawling vs. indexing, AEO, GEO, ChatGPT Search discovery, and llms.txt.">
+
+  <!--
+    DEPLOYMENT URL NOTE:
+    Replace https://adarshaccreteinfo.github.io/SEO-Playground/ with your actual GitHub Pages URL.
+    - User/organization site: https://adarshaccreteinfo.github.io/SEO-Playground/articles.html
+    - Project site (repo: seo-playground): https://adarshaccreteinfo.github.io/SEO-Playground/seo-playground/articles.html
+  -->
+  <link rel="canonical" href="https://adarshaccreteinfo.github.io/SEO-Playground/articles.html">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SEO Playground">
+  <meta property="og:title" content="SEO, AEO &amp; GEO Articles — Technical Guides &amp; Crawler Reference">
+  <meta property="og:description" content="Nine concise, source-backed articles on SEO, Google Search Console, robots.txt, XML sitemaps, AEO, GEO, ChatGPT Search, and llms.txt.">
+  <meta property="og:url" content="https://adarshaccreteinfo.github.io/SEO-Playground/articles.html">
+  <meta property="og:image" content="https://adarshaccreteinfo.github.io/SEO-Playground/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SEO Playground banner showing SEO, AEO, GEO, and Search &amp; AI Crawler Testing">
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SEO, AEO &amp; GEO Articles — Technical Guides &amp; Crawler Reference">
+  <meta name="twitter:description" content="Nine concise, source-backed articles on SEO, Google Search Console, robots.txt, XML sitemaps, AEO, GEO, ChatGPT Search, and llms.txt.">
+  <meta name="twitter:image" content="https://adarshaccreteinfo.github.io/SEO-Playground/assets/og-image.png">
+  <meta name="twitter:image:alt" content="SEO Playground banner showing SEO, AEO, GEO, and Search &amp; AI Crawler Testing">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "SEO, AEO & GEO Educational Articles",
+    "url": "https://adarshaccreteinfo.github.io/SEO-Playground/articles.html",
+    "description": "A collection of educational articles explaining traditional SEO, Google Search Console, robots.txt, XML sitemaps, AEO, GEO, ChatGPT Search discovery, and llms.txt.",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "SEO Playground",
+      "url": "https://adarshaccreteinfo.github.io/SEO-Playground/"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "What is SEO and how does it work?",
+          "url": "https://adarshaccreteinfo.github.io/SEO-Playground/articles.html#what-is-seo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What is Google Search Console?",
+          "url": "https://adarshaccreteinfo.github.io/SEO-Playground/articles.html#google-search-console"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What is robots.txt?",
+          "url": "https://adarshaccreteinfo.github.io/SEO-Playground/articles.html#robots-txt"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "What is an XML sitemap?",
+          "url": "https://adarshaccreteinfo.github.io/SEO-Playground/articles.html#xml-sitemap"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "What is the difference between crawling and indexing?",
+          "url": "https://adarshaccreteinfo.github.io/SEO-Playground/articles.html#crawling-vs-indexing"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "What is AEO?",
+          "url": "https://adarshaccreteinfo.github.io/SEO-Playground/articles.html#what-is-aeo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "What is GEO?",
+          "url": "https://adarshaccreteinfo.github.io/SEO-Playground/articles.html#what-is-geo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "How does ChatGPT discover and reference websites?",
+          "url": "https://adarshaccreteinfo.github.io/SEO-Playground/articles.html#chatgpt-discovery"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "What is llms.txt, and does Google use it?",
+          "url": "https://adarshaccreteinfo.github.io/SEO-Playground/articles.html#llms-txt"
+        }
+      ]
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://adarshaccreteinfo.github.io/SEO-Playground/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Articles",
+        "item": "https://adarshaccreteinfo.github.io/SEO-Playground/articles.html"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">SEO <span>Playground</span></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="articles.html" aria-current="page">Articles</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Articles</li>
+        </ol>
+      </nav>
+
+      <h1>SEO, AEO, and GEO Reference Articles</h1>
+      <p class="lead">
+        Self-contained guides explaining how traditional search engines and AI search crawlers discover, interpret, and index public websites.
+      </p>
+
+      <nav class="toc" aria-label="Article topics">
+        <h2>Topics Covered</h2>
+        <ol>
+          <li><a href="#what-is-seo">What is SEO and how does it work?</a></li>
+          <li><a href="#google-search-console">What is Google Search Console?</a></li>
+          <li><a href="#robots-txt">What is robots.txt?</a></li>
+          <li><a href="#xml-sitemap">What is an XML sitemap?</a></li>
+          <li><a href="#crawling-vs-indexing">What is the difference between crawling and indexing?</a></li>
+          <li><a href="#what-is-aeo">What is AEO?</a></li>
+          <li><a href="#what-is-geo">What is GEO?</a></li>
+          <li><a href="#chatgpt-discovery">How does ChatGPT discover and reference websites?</a></li>
+          <li><a href="#llms-txt">What is llms.txt, and does Google use it?</a></li>
+        </ol>
+      </nav>
+
+      <article class="article-entry" id="what-is-seo">
+        <h2>1. What is SEO and how does it work?</h2>
+        <p class="direct-answer">
+          Search Engine Optimization (SEO) is the process of making a website's technical structure and content easy for search engines to crawl, index, and match to relevant user queries.
+        </p>
+        <h3>How the Process Works</h3>
+        <p>
+          Search engines discover URLs through links and sitemaps, fetch page content with automated crawlers, store parsed information in an index, and rank pages when users search. SEO helps at each step by removing technical blockers and presenting clear, helpful information.
+        </p>
+        <h3>Core Elements of Basic SEO</h3>
+        <ul>
+          <li>Descriptive, unique <code>&lt;title&gt;</code> tags and meta descriptions for every page.</li>
+          <li>Logical heading hierarchy (<code>&lt;h1&gt;</code> through <code>&lt;h3&gt;</code>) and semantic HTML5 landmarks.</li>
+          <li>Canonical URLs (<code>&lt;link rel="canonical"&gt;</code>) to indicate the preferred URL for a page.</li>
+          <li>Accessible internal links connecting related pages.</li>
+        </ul>
+        <p>
+          Reference: <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener noreferrer">Google Search Central — SEO Starter Guide</a>.
+        </p>
+      </article>
+
+      <article class="article-entry" id="google-search-console">
+        <h2>2. What is Google Search Console?</h2>
+        <p class="direct-answer">
+          Google Search Console (GSC) is a free web service provided by Google that helps site owners monitor, maintain, and troubleshoot how their website appears in Google Search.
+        </p>
+        <h3>Key Capabilities</h3>
+        <ul>
+          <li><strong>URL Inspection:</strong> Check whether a specific URL is indexed, view the last crawl date, and see how Googlebot rendered the page.</li>
+          <li><strong>Sitemaps:</strong> Submit <code>sitemap.xml</code> and monitor how many submitted URLs were discovered.</li>
+          <li><strong>Performance Reports:</strong> Review queries, clicks, impressions, and average positions for indexed pages.</li>
+          <li><strong>Page Indexing &amp; Enhancements:</strong> Identify crawl errors, blocked resources, or structured data issues.</li>
+        </ul>
+        <p>
+          Reference: <a href="https://support.google.com/webmasters/answer/9128668" target="_blank" rel="noopener noreferrer">Google Search Console Help Overview</a>.
+        </p>
+      </article>
+
+      <article class="article-entry" id="robots-txt">
+        <h2>3. What is robots.txt?</h2>
+        <p class="direct-answer">
+          <code>robots.txt</code> is a plain-text file placed at the root of a website (for example, <code>https://example.com/robots.txt</code>) that tells automated web crawlers which paths they are allowed or disallowed from fetching.
+        </p>
+        <h3>How Crawler Directives Work</h3>
+        <p>
+          Each rule block starts with a <code>User-agent</code> line naming a specific crawler (or <code>*</code> for all crawlers), followed by <code>Allow</code> or <code>Disallow</code> paths. A <code>Sitemap</code> directive at the end points crawlers to your XML sitemap.
+        </p>
+        <h3>Example: Allowing Search Discovery While Blocking Training Crawls</h3>
+        <pre><code>User-agent: Googlebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://adarshaccreteinfo.github.io/SEO-Playground/sitemap.xml</code></pre>
+        <p>
+          Note that <code>robots.txt</code> controls crawling, not indexing—if an external page links to a disallowed URL, the URL can still appear in search results without a crawled snippet unless a <code>noindex</code> directive is used on an allowed page.
+        </p>
+        <p>
+          Reference: <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" target="_blank" rel="noopener noreferrer">Google Search Central — Introduction to robots.txt</a>.
+        </p>
+      </article>
+
+      <article class="article-entry" id="xml-sitemap">
+        <h2>4. What is an XML sitemap?</h2>
+        <p class="direct-answer">
+          An XML sitemap (<code>sitemap.xml</code>) is a machine-readable file listing a website's important public URLs so search engines can discover and crawl them efficiently.
+        </p>
+        <h3>When Sitemaps Are Useful</h3>
+        <p>
+          Even on small static websites where every page is linked from the navigation bar, an XML sitemap provides an explicit inventory of canonical URLs and optional <code>&lt;lastmod&gt;</code> dates. It should list only valid, indexable, public URLs—never broken links, redirects, or local development addresses.
+        </p>
+        <h3>Example Structure</h3>
+        <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
+  &lt;url&gt;
+    &lt;loc&gt;https://adarshaccreteinfo.github.io/SEO-Playground/&lt;/loc&gt;
+    &lt;lastmod&gt;2026-11-26&lt;/lastmod&gt;
+  &lt;/url&gt;
+&lt;/urlset&gt;</code></pre>
+        <p>
+          Reference: <a href="https://www.sitemaps.org/protocol.html" target="_blank" rel="noopener noreferrer">sitemaps.org Protocol Specification</a>.
+        </p>
+      </article>
+
+      <article class="article-entry" id="crawling-vs-indexing">
+        <h2>5. What is the difference between crawling and indexing?</h2>
+        <p class="direct-answer">
+          Crawling is the act of fetching a web page's files over the network, whereas indexing is the process of analyzing, storing, and organizing that page's content in a search engine's database.
+        </p>
+        <h3>Why the Distinction Matters</h3>
+        <p>
+          A page can be crawled without being indexed—for example, if it returns an error, has a <code>noindex</code> tag, duplicates another canonical URL, or is deemed low value. Conversely, a page blocked by <code>robots.txt</code> cannot be crawled, so the search engine cannot read its content or structured data.
+        </p>
+        <p>
+          Reference: <a href="https://developers.google.com/search/docs/fundamentals/how-search-works" target="_blank" rel="noopener noreferrer">Google Search Central — In-Depth Guide to How Google Search Works</a>.
+        </p>
+      </article>
+
+      <article class="article-entry" id="what-is-aeo">
+        <h2>6. What is AEO?</h2>
+        <p class="direct-answer">
+          Answer Engine Optimization (AEO) is the practice of formatting web content so search engines and voice or AI assistants can extract clear, direct answers to specific user questions.
+        </p>
+        <h3>Practical AEO Techniques</h3>
+        <ul>
+          <li>Use descriptive, question-based headings (such as <em>"What is an XML sitemap?"</em>).</li>
+          <li>Provide a concise, self-contained answer in the first sentence or paragraph beneath the heading.</li>
+          <li>Organize steps, comparisons, and criteria into clean HTML lists and tables.</li>
+          <li>Include accurate Schema.org JSON-LD where it matches visible page content.</li>
+        </ul>
+        <p>
+          Clear formatting improves readability for human visitors first and helps automated systems parse the structure of your answer without ambiguity.
+        </p>
+      </article>
+
+      <article class="article-entry" id="what-is-geo">
+        <h2>7. What is GEO?</h2>
+        <p class="direct-answer">
+          Generative Engine Optimization (GEO) focuses on making website content clear, verifiable, and easy for generative AI systems to interpret and cite when synthesizing answers.
+        </p>
+        <h3>How GEO Relates to SEO and AEO</h3>
+        <p>
+          While SEO focuses on ranking links and AEO focuses on direct answer extraction, GEO considers how large language models with web search capabilities summarize multi-source information. Effective GEO relies on:
+        </p>
+        <ul>
+          <li>Stating facts plainly without marketing fluff or vague claims.</li>
+          <li>Keeping terminology consistent across pages on the same domain.</li>
+          <li>Citing primary, authoritative documentation when explaining technical standards.</li>
+          <li>Ensuring search-oriented AI crawlers (such as <code>OAI-SearchBot</code>) are not accidentally blocked in <code>robots.txt</code>.</li>
+        </ul>
+        <p>
+          No single HTML tag, schema type, or configuration file guarantees that a page will be cited by ChatGPT, Gemini, Perplexity, or Google AI Overviews.
+        </p>
+      </article>
+
+      <article class="article-entry" id="chatgpt-discovery">
+        <h2>8. How does ChatGPT discover and reference websites?</h2>
+        <p class="direct-answer">
+          ChatGPT discovers and references public websites for search answers through OpenAI's search crawler (<code>OAI-SearchBot</code>) and live user-triggered fetching (<code>ChatGPT-User</code>), which are distinct from its model-training crawler (<code>GPTBot</code>).
+        </p>
+        <h3>OpenAI's Three Main Crawlers</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">User-Agent</th>
+                <th scope="col">Purpose</th>
+                <th scope="col">Effect of Allowing in robots.txt</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><code>OAI-SearchBot</code></th>
+                <td>Search indexing for ChatGPT Search</td>
+                <td>Allows your site to be discovered and linked as a source in ChatGPT Search results.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>ChatGPT-User</code></th>
+                <td>On-demand fetching when a user asks ChatGPT to visit a link or query</td>
+                <td>Lets ChatGPT read the page in response to a user prompt.</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>GPTBot</code></th>
+                <td>Crawling content for AI model training</td>
+                <td>Permits or blocks use of public pages in OpenAI training datasets.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Because these user agents are separate, a site owner can allow <code>OAI-SearchBot</code> for search visibility while disallowing <code>GPTBot</code>.
+        </p>
+        <p>
+          Reference: <a href="https://platform.openai.com/docs/bots" target="_blank" rel="noopener noreferrer">OpenAI Platform — Overview of OpenAI Crawlers</a>.
+        </p>
+      </article>
+
+      <article class="article-entry" id="llms-txt">
+        <h2>9. What is llms.txt, and does Google use it?</h2>
+        <p class="direct-answer">
+          <code>llms.txt</code> is a proposed Markdown file convention placed at a website's root (<code>/llms.txt</code>) to give large language models a curated index of key pages, but it is not a mandatory search-engine standard and Google Search does not require or use it as a ranking signal.
+        </p>
+        <h3>How llms.txt Works</h3>
+        <p>
+          Proposed as a lightweight companion to <code>robots.txt</code> and <code>sitemap.xml</code>, an <code>llms.txt</code> file uses plain Markdown headings and links to point AI tools toward documentation or clean text versions of pages.
+        </p>
+        <h3>Example Format</h3>
+        <pre><code># SEO Playground
+
+&gt; A static educational site for testing SEO, AEO, GEO, and crawler rules.
+
+## Core Pages
+- [Home](https://adarshaccreteinfo.github.io/SEO-Playground/): Overview of SEO, AEO, and GEO
+- [About](https://adarshaccreteinfo.github.io/SEO-Playground/about.html): Testing methodology and tools
+- [Articles](https://adarshaccreteinfo.github.io/SEO-Playground/articles.html): Technical guides</code></pre>
+        <h3>Should You Rely on It for Search?</h3>
+        <p>
+          No. Standard HTML semantics, clean internal links, <code>robots.txt</code>, and <code>sitemap.xml</code> remain the established mechanisms used by search engines. Treat <code>llms.txt</code> as an optional experiment rather than a substitute for core SEO.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 SEO Playground. Built with plain HTML5 and CSS3 for static search testing.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="robots.txt">robots.txt</a></li>
+        <li><a href="sitemap.xml">sitemap.xml</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

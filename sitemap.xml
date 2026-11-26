@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  DEPLOYMENT URL NOTE:
+  Replace https://adarshaccreteinfo.github.io/SEO-Playground/ with your actual GitHub Pages URL.
+  - User/organization site (repo: YOUR-USERNAME.github.io):
+    https://adarshaccreteinfo.github.io/SEO-Playground/
+  - Project site (repo: seo-playground):
+    https://adarshaccreteinfo.github.io/SEO-Playground/seo-playground/
+  Ensure every <loc> URL below matches the <link rel="canonical"> URL on each page.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://adarshaccreteinfo.github.io/SEO-Playground/</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://adarshaccreteinfo.github.io/SEO-Playground/about.html</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://adarshaccreteinfo.github.io/SEO-Playground/articles.html</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
+</urlset>

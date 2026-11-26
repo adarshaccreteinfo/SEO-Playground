@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About SEO Playground — Experimental Setup &amp; Testing Methodology</title>
+  <meta name="description" content="Learn why SEO Playground was created, what SEO testing involves, how crawling, indexing, and ranking differ, and which tools are used to test traditional and AI search.">
+
+  <!--
+    DEPLOYMENT URL NOTE:
+    Replace https://adarshaccreteinfo.github.io/SEO-Playground/ with your actual GitHub Pages URL.
+    - User/organization site: https://adarshaccreteinfo.github.io/SEO-Playground/about.html
+    - Project site (repo: seo-playground): https://adarshaccreteinfo.github.io/SEO-Playground/seo-playground/about.html
+  -->
+  <link rel="canonical" href="https://adarshaccreteinfo.github.io/SEO-Playground/about.html">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SEO Playground">
+  <meta property="og:title" content="About SEO Playground — Experimental Setup &amp; Testing Methodology">
+  <meta property="og:description" content="Why SEO Playground exists, how traditional and AI search differ, and which tools are used to inspect crawlability and structured data.">
+  <meta property="og:url" content="https://adarshaccreteinfo.github.io/SEO-Playground/about.html">
+  <meta property="og:image" content="https://adarshaccreteinfo.github.io/SEO-Playground/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SEO Playground banner showing SEO, AEO, GEO, and Search &amp; AI Crawler Testing">
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About SEO Playground — Experimental Setup &amp; Testing Methodology">
+  <meta name="twitter:description" content="Why SEO Playground exists, how traditional and AI search differ, and which tools are used to inspect crawlability and structured data.">
+  <meta name="twitter:image" content="https://adarshaccreteinfo.github.io/SEO-Playground/assets/og-image.png">
+  <meta name="twitter:image:alt" content="SEO Playground banner showing SEO, AEO, GEO, and Search &amp; AI Crawler Testing">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About SEO Playground",
+    "url": "https://adarshaccreteinfo.github.io/SEO-Playground/about.html",
+    "description": "Explanation of SEO Playground's purpose, testing methodology, crawling vs. indexing vs. ranking, AEO/GEO concepts, and official documentation references.",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "SEO Playground",
+      "url": "https://adarshaccreteinfo.github.io/SEO-Playground/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://adarshaccreteinfo.github.io/SEO-Playground/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://adarshaccreteinfo.github.io/SEO-Playground/about.html"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">SEO <span>Playground</span></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="articles.html">Articles</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">About</li>
+        </ol>
+      </nav>
+
+      <h1>About SEO Playground</h1>
+      <p class="lead">
+        SEO Playground is a lightweight, transparent static website built to observe how search engines and AI search crawlers read, validate, and index standard HTML pages.
+      </p>
+
+      <section aria-labelledby="why-created">
+        <h2 id="why-created">Why This Website Was Created</h2>
+        <p>
+          Many modern web tutorials focus on complex JavaScript frameworks, which can obscure what a crawler actually receives on the initial HTTP response. This site uses plain HTML5 and CSS3 with zero client-side rendering dependencies so every tag—title, meta description, canonical link, Open Graph metadata, and JSON-LD—can be inspected directly in the page source.
+        </p>
+      </section>
+
+      <section aria-labelledby="what-testing-involves">
+        <h2 id="what-testing-involves">What SEO Testing Involves</h2>
+        <p>
+          Practical SEO testing is an iterative process of publishing clean pages, verifying how crawlers access them, and checking diagnostic tools for errors or ambiguities. On a small static site like this, testing includes:
+        </p>
+        <ul>
+          <li>Verifying that <code>robots.txt</code> permits search crawlers while blocking unwanted bots.</li>
+          <li>Submitting <code>sitemap.xml</code> and confirming that listed URLs match canonical tags.</li>
+          <li>Validating Schema.org JSON-LD syntax and ensuring structured data reflects visible page content.</li>
+          <li>Checking how pages render on mobile and desktop viewports without layout shifts or broken links.</li>
+          <li>Observing how clearly written, structured headings and definitions appear in search previews.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="crawling-indexing-ranking">
+        <h2 id="crawling-indexing-ranking">Crawling vs. Indexing vs. Ranking</h2>
+        <p>
+          These three terms describe separate stages in a search engine's pipeline. Solving a problem at one stage does not automatically guarantee success at the next.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Stage</th>
+                <th scope="col">What Happens</th>
+                <th scope="col">Common Signals &amp; Files Involved</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Crawling</th>
+                <td>An automated bot fetches the page's HTML and linked assets over HTTP.</td>
+                <td><code>robots.txt</code>, server status codes, internal links, <code>sitemap.xml</code></td>
+              </tr>
+              <tr>
+                <th scope="row">Indexing</th>
+                <td>The search engine parses, understands, and stores the page in its searchable index.</td>
+                <td>Canonical tags, <code>noindex</code> directives, semantic HTML, structured data</td>
+              </tr>
+              <tr>
+                <th scope="row">Ranking</th>
+                <td>Algorithms order indexed pages by relevance and quality for a specific user query.</td>
+                <td>Content helpfulness, topic clarity, page experience, and authoritative references</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="traditional-vs-ai-search">
+        <h2 id="traditional-vs-ai-search">Traditional Search Engines vs. AI-Powered Search</h2>
+        <p>
+          Traditional search engines return a ranked list of links, snippets, and occasional rich features based on indexed web pages. Users click through to read the source.
+        </p>
+        <p>
+          AI-powered search systems—such as ChatGPT Search, Perplexity, and Google AI Overviews—retrieve relevant passages from indexed or live-fetched pages and synthesize a direct natural-language response, often accompanied by inline citations. While traditional search emphasizes link-level relevance, AI search places extra value on self-contained, unambiguous explanations that can be accurately quoted or summarized.
+        </p>
+      </section>
+
+      <section aria-labelledby="aeo-geo-meaning">
+        <h2 id="aeo-geo-meaning">What AEO and GEO Mean</h2>
+        <ul>
+          <li>
+            <strong>AEO (Answer Engine Optimization):</strong> Structuring content so systems can extract direct, accurate answers—for example, placing a concise definition immediately beneath a question-based heading.
+          </li>
+          <li>
+            <strong>GEO (Generative Engine Optimization):</strong> Writing clear, well-organized, factually consistent content that generative AI systems can reliably interpret and cite when synthesizing answers.
+          </li>
+        </ul>
+        <p>
+          Neither AEO nor GEO replaces traditional technical SEO, and no HTML tag or schema guarantees that an AI system will cite a page. Instead, both build on clear writing, accurate facts, and accessible HTML.
+        </p>
+      </section>
+
+      <section aria-labelledby="testing-tools">
+        <h2 id="testing-tools">Tools Used for Testing</h2>
+        <ul>
+          <li><strong>Google Search Console:</strong> Sitemap submission, URL Inspection, and indexing diagnostics.</li>
+          <li><strong>Schema Markup Validator / Rich Results Test:</strong> Validating JSON-LD syntax and Schema.org properties.</li>
+          <li><strong>Browser DevTools &amp; Lighthouse:</strong> Checking semantic structure, accessibility contrast, mobile responsiveness, and page weight.</li>
+          <li><strong>Command-line HTTP inspection (<code>curl</code>):</strong> Verifying raw HTML responses, HTTP status codes, and <code>robots.txt</code> rules without JavaScript execution.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="official-docs">
+        <h2 id="official-docs">Official Documentation References</h2>
+        <p>
+          All technical configurations on this site are aligned with primary documentation from search and AI crawler operators:
+        </p>
+        <ul>
+          <li>
+            <a href="https://developers.google.com/search/docs" target="_blank" rel="noopener noreferrer">Google Search Central Documentation</a> — Official guidance on crawling, indexing, sitemaps, structured data, and Search Console.
+          </li>
+          <li>
+            <a href="https://platform.openai.com/docs/bots" target="_blank" rel="noopener noreferrer">OpenAI Crawlers Documentation</a> — Official reference for <code>OAI-SearchBot</code>, <code>GPTBot</code>, and <code>ChatGPT-User</code>.
+          </li>
+        </ul>
+        <p>
+          Continue to the <a href="articles.html">Articles page</a> for step-by-step explanations of each core concept.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 SEO Playground. Built with plain HTML5 and CSS3 for static search testing.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="robots.txt">robots.txt</a></li>
+        <li><a href="sitemap.xml">sitemap.xml</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

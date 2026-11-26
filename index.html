@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO Playground — Learn SEO, AEO, GEO &amp; Search Crawler Testing</title>
+  <meta name="description" content="SEO Playground is an educational static website for testing traditional SEO, Google Search Console, AI search crawlers, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO).">
+
+  <!--
+    DEPLOYMENT URL NOTE:
+    Replace https://adarshaccreteinfo.github.io/SEO-Playground/ with your actual GitHub Pages URL.
+    - For a GitHub Pages user/organization site (repo: YOUR-USERNAME.github.io):
+      use https://adarshaccreteinfo.github.io/SEO-Playground/
+    - For a GitHub Pages project site (repo: seo-playground):
+      use https://adarshaccreteinfo.github.io/SEO-Playground/seo-playground/
+    Update the canonical URL, Open Graph URLs, og:image, twitter:image, and JSON-LD URLs to match.
+  -->
+  <link rel="canonical" href="https://adarshaccreteinfo.github.io/SEO-Playground/">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SEO Playground">
+  <meta property="og:title" content="SEO Playground — Learn SEO, AEO, GEO &amp; Search Crawler Testing">
+  <meta property="og:description" content="A practical learning website for experimenting with traditional SEO, Google Search Console, AI search crawlers, AEO, and GEO.">
+  <meta property="og:url" content="https://adarshaccreteinfo.github.io/SEO-Playground/">
+  <meta property="og:image" content="https://adarshaccreteinfo.github.io/SEO-Playground/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SEO Playground banner showing SEO, AEO, GEO, and Search &amp; AI Crawler Testing">
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SEO Playground — Learn SEO, AEO, GEO &amp; Search Crawler Testing">
+  <meta name="twitter:description" content="A practical learning website for experimenting with traditional SEO, Google Search Console, AI search crawlers, AEO, and GEO.">
+  <meta name="twitter:image" content="https://adarshaccreteinfo.github.io/SEO-Playground/assets/og-image.png">
+  <meta name="twitter:image:alt" content="SEO Playground banner showing SEO, AEO, GEO, and Search &amp; AI Crawler Testing">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "SEO Playground",
+    "url": "https://adarshaccreteinfo.github.io/SEO-Playground/",
+    "description": "A practical learning website for experimenting with traditional SEO, Google Search Console, AI search crawlers, AEO, and GEO.",
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">SEO <span>Playground</span></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="articles.html">Articles</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <section class="hero">
+        <h1>SEO Playground: Testing Search, AI Crawlers, and Website Discoverability</h1>
+        <p class="lead">
+          A minimal, static educational website built to demonstrate and test how traditional search engines, Google Search Console, and AI-powered search systems discover, read, and interpret public web pages.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="articles.html">Read the SEO &amp; AI Search Guides</a>
+          <a class="btn btn-secondary" href="about.html">About This Experiment</a>
+        </div>
+        <figure class="hero-figure">
+          <img
+            src="assets/og-image.png"
+            alt="SEO Playground overview graphic highlighting SEO, AEO, GEO, and Search and AI Crawler Testing"
+            width="1200"
+            height="630"
+          >
+          <figcaption>SEO Playground static testbed for crawlability, structured data, and answer-ready content.</figcaption>
+        </figure>
+      </section>
+
+      <section aria-labelledby="what-is-seo">
+        <h2 id="what-is-seo">What Is SEO?</h2>
+        <p>
+          <strong>Search Engine Optimization (SEO)</strong> is the practice of structuring a website's HTML, content, and technical configuration so search engines can crawl, index, and understand its pages accurately. Good SEO makes a site easy for both users and automated crawlers to navigate without relying on opaque scripts or hidden metadata.
+        </p>
+      </section>
+
+      <section aria-labelledby="how-search-engines-discover">
+        <h2 id="how-search-engines-discover">How Search Engines Discover and Index Websites</h2>
+        <p>
+          Search engines operate in distinct stages before a page ever appears in search results:
+        </p>
+        <ol>
+          <li><strong>Discovery:</strong> Crawlers find URLs by following links from known pages or reading an XML sitemap (<code>sitemap.xml</code>).</li>
+          <li><strong>Crawling:</strong> Automated bots such as Googlebot check <code>robots.txt</code> for permission, fetch the HTML, and inspect linked resources.</li>
+          <li><strong>Indexing:</strong> The search engine parses headings, text, canonical tags, and Schema.org structured data, then stores a representation of the page in its index.</li>
+          <li><strong>Ranking &amp; Retrieval:</strong> When a user submits a query, algorithms evaluate relevance, clarity, and page quality to decide which indexed pages to show.</li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="seo-aeo-geo">
+        <h2 id="seo-aeo-geo">Understanding SEO, AEO, and GEO</h2>
+        <p>
+          Modern web discoverability spans classic link-based search engines, direct answer interfaces, and generative AI systems. While the underlying fundamentals—clear HTML, accurate facts, and crawlable pages—overlap, each discipline emphasizes a slightly different user experience.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Approach</th>
+                <th scope="col">Full Name</th>
+                <th scope="col">Primary Focus</th>
+                <th scope="col">Key Practice</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">SEO</th>
+                <td>Search Engine Optimization</td>
+                <td>Traditional search result listings</td>
+                <td>Clean HTML, canonical URLs, sitemaps, internal links, and helpful content</td>
+              </tr>
+              <tr>
+                <th scope="row">AEO</th>
+                <td>Answer Engine Optimization</td>
+                <td>Direct answers and featured snippets</td>
+                <td>Question-based headings, concise definitions, lists, and structured data</td>
+              </tr>
+              <tr>
+                <th scope="row">GEO</th>
+                <td>Generative Engine Optimization</td>
+                <td>AI-generated summaries and citations</td>
+                <td>Self-contained factual explanations, clear attribution, and crawler access</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Explore detailed definitions and examples in our <a href="articles.html">educational articles collection</a>.
+        </p>
+      </section>
+
+      <section aria-labelledby="gsc-overview">
+        <h2 id="gsc-overview">How Google Search Console Works</h2>
+        <p>
+          <strong>Google Search Console (GSC)</strong> is a free diagnostic platform from Google that shows how Googlebot interacts with your site. After verifying domain or URL-prefix ownership, site owners can submit <code>sitemap.xml</code>, run the URL Inspection tool on individual pages, review indexing coverage, and monitor search impressions and clicks.
+        </p>
+        <p>
+          Learn more about how this playground is configured for GSC testing on the <a href="about.html">About page</a>.
+        </p>
+      </section>
+
+      <section aria-labelledby="ai-crawlers-overview">
+        <h2 id="ai-crawlers-overview">How AI Crawlers Discover Public Website Content</h2>
+        <p>
+          AI search tools and assistants rely on dedicated web crawlers to fetch public pages—either to answer live user queries or to build training datasets. Site owners can control these bots independently using <code>robots.txt</code>.
+        </p>
+        <div class="callout">
+          <p>
+            <strong>Playground configuration:</strong> This site's <code>robots.txt</code> allows <code>Googlebot</code> and OpenAI's <code>OAI-SearchBot</code> (used for ChatGPT Search discovery) while disallowing <code>GPTBot</code> (used for model training).
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="what-you-can-learn">
+        <h2 id="what-you-can-learn">What You Can Learn From This Website</h2>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Technical Foundations</h3>
+            <p>Inspect working examples of semantic HTML5, canonical link tags, Open Graph metadata, <code>robots.txt</code>, and <code>sitemap.xml</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Structured Data</h3>
+            <p>Review valid Schema.org JSON-LD blocks (<code>WebSite</code>, <code>AboutPage</code>, <code>CollectionPage</code>, and <code>BreadcrumbList</code>) embedded directly in HTML.</p>
+          </article>
+          <article class="card">
+            <h3>AI &amp; Search Clarity</h3>
+            <p>Read concise, source-backed guides on AEO, GEO, ChatGPT Search discovery, and proposed conventions like <code>llms.txt</code>.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 SEO Playground. Built with plain HTML5 and CSS3 for static search testing.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="robots.txt">robots.txt</a></li>
+        <li><a href="sitemap.xml">sitemap.xml</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

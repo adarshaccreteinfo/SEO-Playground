@@ -1,0 +1,29 @@
+# ==============================================================================
+# robots.txt for SEO Playground
+# ==============================================================================
+# DEPLOYMENT URL NOTE:
+# Update the Sitemap URL below before deploying to GitHub Pages:
+# - User/organization site: https://adarshaccreteinfo.github.io/SEO-Playground/sitemap.xml
+# - Project site (repo: seo-playground): https://adarshaccreteinfo.github.io/SEO-Playground/seo-playground/sitemap.xml
+# ==============================================================================
+
+# Allow all standard search engine crawlers to access public pages
+User-agent: *
+Allow: /
+
+# Explicitly allow Google's primary web crawler (Googlebot)
+User-agent: Googlebot
+Allow: /
+
+# Explicitly allow OpenAI's search crawler (OAI-SearchBot) so pages can be
+# discovered and cited in ChatGPT Search results
+User-agent: OAI-SearchBot
+Allow: /
+
+# Disallow OpenAI's model-training crawler (GPTBot) — allowing search
+# discovery via OAI-SearchBot does not require allowing training crawls
+User-agent: GPTBot
+Disallow: /
+
+# Location of the XML sitemap for crawler discovery
+Sitemap: https://adarshaccreteinfo.github.io/SEO-Playground/sitemap.xml
